@@ -2,5 +2,6 @@
     "port": 12345,
     "queueSize": 512,
     "logToFile": true,
+    "logFileName": "message_server.log",
     "logFileSize": 5
 }
